@@ -67,3 +67,4 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 # laravel-farrel
 # laravel-farrel
 # laravel-karel
+# laravel-karel
